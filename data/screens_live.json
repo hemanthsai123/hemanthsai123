@@ -1,47 +1,88 @@
 {
-  "highs": [],
-  "volume": [
+  "highs": [
     {
-      "sym": "SHRIRAMFIN",
-      "x": 3.3,
-      "chg": -3.99
+      "sym": "ICICIBANK",
+      "price": 1685.1,
+      "chg": 5.75
     },
     {
-      "sym": "ADANIPORTS",
-      "x": 2.3,
-      "chg": -1.64
+      "sym": "ETERNAL",
+      "price": 381.8,
+      "chg": 5.18
+    },
+    {
+      "sym": "DIVISLAB",
+      "price": 12158.5,
+      "chg": 5.18
+    },
+    {
+      "sym": "TECHM",
+      "price": 950.5,
+      "chg": 4.8
+    }
+  ],
+  "volume": [
+    {
+      "sym": "JSWSTEEL",
+      "x": 3.8,
+      "chg": 0.85
+    },
+    {
+      "sym": "ADANIENT",
+      "x": 3.1,
+      "chg": -0.05
+    },
+    {
+      "sym": "BRITANNIA",
+      "x": 3.0,
+      "chg": -1.39
+    },
+    {
+      "sym": "ASIANPAINT",
+      "x": 3.0,
+      "chg": 0.53
+    },
+    {
+      "sym": "BEL",
+      "x": 3.0,
+      "chg": -0.19
+    },
+    {
+      "sym": "HINDUNILVR",
+      "x": 3.0,
+      "chg": 1.39
     }
   ],
   "momentum": [
     {
-      "sym": "HDFCBANK",
-      "chg": -0.55,
-      "rsi": 71.0
-    },
-    {
       "sym": "ITC",
-      "chg": -0.75,
-      "rsi": 70.4
+      "chg": 1.92,
+      "rsi": 73.8
     },
     {
-      "sym": "DIVISLAB",
-      "chg": -0.61,
-      "rsi": 70.2
+      "sym": "HDFCBANK",
+      "chg": 1.99,
+      "rsi": 73.6
     },
     {
-      "sym": "RELIANCE",
-      "chg": -0.97,
-      "rsi": 67.5
+      "sym": "SBIN",
+      "chg": 3.61,
+      "rsi": 72.1
     },
     {
-      "sym": "MARUTI",
-      "chg": -1.78,
-      "rsi": 66.6
+      "sym": "ICICIBANK",
+      "chg": 5.75,
+      "rsi": 70.5
     },
     {
-      "sym": "HINDUNILVR",
-      "chg": -0.64,
-      "rsi": 66.1
+      "sym": "SUNPHARMA",
+      "chg": 3.69,
+      "rsi": 70.3
+    },
+    {
+      "sym": "SBILIFE",
+      "chg": 1.67,
+      "rsi": 68.9
     }
   ],
   "scanned": 49,
