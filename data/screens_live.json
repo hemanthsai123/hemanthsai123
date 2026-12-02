@@ -1,90 +1,55 @@
 {
   "highs": [
     {
-      "sym": "ICICIBANK",
-      "price": 1685.1,
-      "chg": 5.75
-    },
-    {
-      "sym": "ETERNAL",
-      "price": 381.8,
-      "chg": 5.18
-    },
-    {
       "sym": "DIVISLAB",
-      "price": 12158.5,
-      "chg": 5.18
+      "price": 12369.0,
+      "chg": 1.94
     },
     {
-      "sym": "TECHM",
-      "price": 950.5,
-      "chg": 4.8
+      "sym": "KOTAKBANK",
+      "price": 518.6,
+      "chg": -0.21
     }
   ],
   "volume": [
     {
-      "sym": "JSWSTEEL",
-      "x": 3.8,
-      "chg": 0.85
-    },
-    {
-      "sym": "ADANIENT",
-      "x": 3.1,
-      "chg": -0.05
-    },
-    {
-      "sym": "BRITANNIA",
-      "x": 3.0,
-      "chg": -1.39
-    },
-    {
-      "sym": "ASIANPAINT",
-      "x": 3.0,
-      "chg": 0.53
-    },
-    {
-      "sym": "BEL",
-      "x": 3.0,
-      "chg": -0.19
-    },
-    {
-      "sym": "HINDUNILVR",
-      "x": 3.0,
-      "chg": 1.39
+      "sym": "TRENT",
+      "x": 2.4,
+      "chg": 3.56
     }
   ],
   "momentum": [
     {
-      "sym": "ITC",
-      "chg": 1.92,
-      "rsi": 73.8
+      "sym": "TRENT",
+      "chg": 3.56,
+      "rsi": 73.4
+    },
+    {
+      "sym": "KOTAKBANK",
+      "chg": -0.21,
+      "rsi": 69.7
     },
     {
       "sym": "HDFCBANK",
-      "chg": 1.99,
-      "rsi": 73.6
+      "chg": -1.5,
+      "rsi": 65.9
     },
     {
-      "sym": "SBIN",
-      "chg": 3.61,
-      "rsi": 72.1
+      "sym": "BEL",
+      "chg": -0.76,
+      "rsi": 65.5
+    },
+    {
+      "sym": "HINDUNILVR",
+      "chg": -1.53,
+      "rsi": 65.1
     },
     {
       "sym": "ICICIBANK",
-      "chg": 5.75,
-      "rsi": 70.5
-    },
-    {
-      "sym": "SUNPHARMA",
-      "chg": 3.69,
-      "rsi": 70.3
-    },
-    {
-      "sym": "SBILIFE",
-      "chg": 1.67,
-      "rsi": 68.9
+      "chg": 0.18,
+      "rsi": 63.9
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-01"
+  "asof": "2026-12-02"
 }

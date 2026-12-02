@@ -1,24 +1,16 @@
 {
-  "asof": "2026-11-30",
-  "asof_label": "Mon 30 Nov 2026",
+  "asof": "2026-12-02",
+  "asof_label": "Wed 02 Dec 2026",
   "session": "NSE close",
   "source": "Yahoo Finance via yfinance (delayed); sectors and breadth from NSE end-of-day files",
   "hero": {
     "name": "Nifty 50",
-    "close": 26150.55,
-    "points": 543.35,
-    "pct": 2.12,
+    "close": 25622.7,
+    "points": -270.55,
+    "pct": -1.04,
     "month_pct": 1.4
   },
   "series": [
-    {
-      "d": "19 Nov",
-      "c": 25514.3
-    },
-    {
-      "d": "20 Nov",
-      "c": 25800.6
-    },
     {
       "d": "23 Nov",
       "c": 25349.65
@@ -38,14 +30,22 @@
     {
       "d": "30 Nov",
       "c": 26150.55
+    },
+    {
+      "d": "1 Dec",
+      "c": 25893.25
+    },
+    {
+      "d": "2 Dec",
+      "c": 25622.7
     }
   ],
   "indices": [
     {
       "key": "bank",
       "name": "Nifty Bank",
-      "close": 64787.15,
-      "pct": 2.77,
+      "close": 63699.55,
+      "pct": -0.73,
       "month_pct": 0.51
     },
     {
@@ -72,8 +72,8 @@
     {
       "key": "vix",
       "name": "India VIX",
-      "close": 16.16,
-      "pct": -2.36,
+      "close": 16.03,
+      "pct": 1.66,
       "month_pct": 12.08
     }
   ],
