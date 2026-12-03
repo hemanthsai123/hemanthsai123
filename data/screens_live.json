@@ -1,55 +1,65 @@
 {
   "highs": [
     {
-      "sym": "DIVISLAB",
-      "price": 12369.0,
-      "chg": 1.94
+      "sym": "KOTAKBANK",
+      "price": 519.7,
+      "chg": 1.59
     },
     {
-      "sym": "KOTAKBANK",
-      "price": 518.6,
-      "chg": -0.21
+      "sym": "DIVISLAB",
+      "price": 12134.0,
+      "chg": -0.2
     }
   ],
   "volume": [
     {
-      "sym": "TRENT",
+      "sym": "DRREDDY",
+      "x": 2.7,
+      "chg": 0.83
+    },
+    {
+      "sym": "TMPV",
       "x": 2.4,
-      "chg": 3.56
+      "chg": 3.45
+    },
+    {
+      "sym": "POWERGRID",
+      "x": 2.2,
+      "chg": -2.93
     }
   ],
   "momentum": [
     {
-      "sym": "TRENT",
-      "chg": 3.56,
-      "rsi": 73.4
-    },
-    {
-      "sym": "KOTAKBANK",
-      "chg": -0.21,
-      "rsi": 69.7
-    },
-    {
       "sym": "HDFCBANK",
-      "chg": -1.5,
-      "rsi": 65.9
-    },
-    {
-      "sym": "BEL",
-      "chg": -0.76,
-      "rsi": 65.5
+      "chg": -0.71,
+      "rsi": 71.1
     },
     {
       "sym": "HINDUNILVR",
-      "chg": -1.53,
-      "rsi": 65.1
+      "chg": 1.36,
+      "rsi": 70.8
     },
     {
-      "sym": "ICICIBANK",
-      "chg": 0.18,
-      "rsi": 63.9
+      "sym": "KOTAKBANK",
+      "chg": 1.59,
+      "rsi": 70.6
+    },
+    {
+      "sym": "ITC",
+      "chg": -0.74,
+      "rsi": 70.4
+    },
+    {
+      "sym": "BEL",
+      "chg": 2.17,
+      "rsi": 69.0
+    },
+    {
+      "sym": "SBILIFE",
+      "chg": -0.11,
+      "rsi": 68.5
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-02"
+  "asof": "2026-12-03"
 }
