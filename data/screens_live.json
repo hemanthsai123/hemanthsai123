@@ -1,52 +1,52 @@
 {
   "highs": [
     {
-      "sym": "APOLLOHOSP",
-      "price": 9358.0,
-      "chg": 2.74
-    },
-    {
-      "sym": "DIVISLAB",
-      "price": 12727.0,
-      "chg": 0.36
+      "sym": "AXISBANK",
+      "price": 1443.0,
+      "chg": 2.52
     },
     {
       "sym": "KOTAKBANK",
-      "price": 518.8,
-      "chg": 0.28
+      "price": 529.95,
+      "chg": 2.44
+    },
+    {
+      "sym": "DIVISLAB",
+      "price": 12841.0,
+      "chg": 1.26
     }
   ],
   "volume": [],
   "momentum": [
     {
-      "sym": "TRENT",
-      "chg": -0.46,
-      "rsi": 71.1
+      "sym": "KOTAKBANK",
+      "chg": 2.44,
+      "rsi": 73.0
     },
     {
       "sym": "HINDUNILVR",
-      "chg": 1.54,
-      "rsi": 70.4
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "chg": 2.74,
-      "rsi": 69.7
-    },
-    {
-      "sym": "KOTAKBANK",
-      "chg": 0.28,
-      "rsi": 69.2
-    },
-    {
-      "sym": "BEL",
-      "chg": -0.84,
-      "rsi": 66.2
+      "chg": 1.83,
+      "rsi": 70.9
     },
     {
       "sym": "HDFCBANK",
-      "chg": -1.22,
-      "rsi": 63.5
+      "chg": 0.01,
+      "rsi": 67.9
+    },
+    {
+      "sym": "AXISBANK",
+      "chg": 2.52,
+      "rsi": 67.3
+    },
+    {
+      "sym": "BEL",
+      "chg": -0.86,
+      "rsi": 66.1
+    },
+    {
+      "sym": "CIPLA",
+      "chg": 0.41,
+      "rsi": 65.8
     }
   ],
   "scanned": 49,
