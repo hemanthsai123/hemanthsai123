@@ -1,65 +1,80 @@
 {
   "highs": [
     {
-      "sym": "APOLLOHOSP",
-      "price": 9384.0,
-      "chg": 3.03
+      "sym": "TECHM",
+      "price": 963.05,
+      "chg": 5.38
     },
     {
       "sym": "DRREDDY",
-      "price": 1405.0,
-      "chg": 2.87
+      "price": 1437.0,
+      "chg": 3.86
+    },
+    {
+      "sym": "AXISBANK",
+      "price": 1454.0,
+      "chg": 0.76
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "price": 9348.0,
+      "chg": 0.72
     },
     {
       "sym": "DIVISLAB",
-      "price": 12681.0,
-      "chg": 1.86
-    },
-    {
-      "sym": "KOTAKBANK",
-      "price": 517.35,
-      "chg": -0.39
+      "price": 12875.0,
+      "chg": 0.26
     }
   ],
   "volume": [
     {
-      "sym": "CIPLA",
-      "x": 2.7,
-      "chg": 2.15
+      "sym": "DRREDDY",
+      "x": 3.1,
+      "chg": 3.86
+    },
+    {
+      "sym": "TECHM",
+      "x": 2.5,
+      "chg": 5.38
+    },
+    {
+      "sym": "HCLTECH",
+      "x": 2.0,
+      "chg": 5.09
     }
   ],
   "momentum": [
     {
-      "sym": "TRENT",
-      "chg": -0.14,
-      "rsi": 73.1
-    },
-    {
-      "sym": "BEL",
-      "chg": 1.6,
-      "rsi": 70.2
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "chg": 3.03,
-      "rsi": 70.2
-    },
-    {
-      "sym": "KOTAKBANK",
-      "chg": -0.39,
-      "rsi": 68.6
+      "sym": "HINDUNILVR",
+      "chg": 0.95,
+      "rsi": 72.4
     },
     {
       "sym": "HDFCBANK",
-      "chg": 0.45,
-      "rsi": 67.8
+      "chg": 0.8,
+      "rsi": 69.3
     },
     {
-      "sym": "HINDUNILVR",
-      "chg": 0.8,
-      "rsi": 67.7
+      "sym": "CIPLA",
+      "chg": 1.22,
+      "rsi": 69.1
+    },
+    {
+      "sym": "AXISBANK",
+      "chg": 0.76,
+      "rsi": 68.7
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "chg": 0.72,
+      "rsi": 67.1
+    },
+    {
+      "sym": "KOTAKBANK",
+      "chg": -1.42,
+      "rsi": 67.0
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-04"
+  "asof": "2026-12-07"
 }
