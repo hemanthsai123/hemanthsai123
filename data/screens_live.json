@@ -1,73 +1,73 @@
 {
   "highs": [
     {
-      "sym": "DRREDDY",
-      "price": 1446.8,
-      "chg": 0.68
+      "sym": "TECHM",
+      "price": 963.05,
+      "chg": 5.38
     },
     {
-      "sym": "JSWSTEEL",
-      "price": 1353.3,
-      "chg": 0.48
+      "sym": "DRREDDY",
+      "price": 1437.0,
+      "chg": 3.86
+    },
+    {
+      "sym": "AXISBANK",
+      "price": 1454.0,
+      "chg": 0.76
     },
     {
       "sym": "APOLLOHOSP",
-      "price": 9350.0,
-      "chg": 0.02
+      "price": 9348.0,
+      "chg": 0.72
     },
     {
-      "sym": "TECHM",
-      "price": 958.45,
-      "chg": -0.48
+      "sym": "DIVISLAB",
+      "price": 12875.0,
+      "chg": 0.26
     }
   ],
   "volume": [
     {
-      "sym": "BEL",
-      "x": 2.7,
-      "chg": -2.77
+      "sym": "DRREDDY",
+      "x": 3.0,
+      "chg": 3.86
     },
     {
       "sym": "TECHM",
-      "x": 2.6,
-      "chg": -0.48
-    },
-    {
-      "sym": "INFY",
-      "x": 2.1,
-      "chg": 0.57
+      "x": 2.5,
+      "chg": 5.38
     }
   ],
   "momentum": [
     {
       "sym": "HINDUNILVR",
-      "chg": 1.14,
-      "rsi": 74.2
-    },
-    {
-      "sym": "CIPLA",
-      "chg": 0.73,
-      "rsi": 70.9
+      "chg": 0.95,
+      "rsi": 72.4
     },
     {
       "sym": "HDFCBANK",
-      "chg": 0.22,
-      "rsi": 69.7
+      "chg": 0.8,
+      "rsi": 69.3
     },
     {
-      "sym": "HCLTECH",
-      "chg": 2.84,
-      "rsi": 69.5
+      "sym": "CIPLA",
+      "chg": 1.22,
+      "rsi": 69.1
     },
     {
-      "sym": "DRREDDY",
-      "chg": 0.68,
-      "rsi": 68.1
+      "sym": "AXISBANK",
+      "chg": 0.76,
+      "rsi": 68.7
     },
     {
       "sym": "APOLLOHOSP",
-      "chg": 0.02,
+      "chg": 0.72,
       "rsi": 67.1
+    },
+    {
+      "sym": "KOTAKBANK",
+      "chg": -1.42,
+      "rsi": 67.0
     }
   ],
   "scanned": 49,
