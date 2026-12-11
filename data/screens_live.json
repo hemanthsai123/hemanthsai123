@@ -1,47 +1,48 @@
 {
   "highs": [
     {
-      "sym": "EICHERMOT",
-      "price": 8373.5,
-      "chg": 1.47
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "price": 9347.0,
-      "chg": -0.14
+      "sym": "ETERNAL",
+      "price": 406.65,
+      "chg": 1.07
     }
   ],
-  "volume": [],
+  "volume": [
+    {
+      "sym": "ADANIPORTS",
+      "x": 2.7,
+      "chg": -1.37
+    }
+  ],
   "momentum": [
     {
       "sym": "ETERNAL",
-      "chg": -0.53,
-      "rsi": 71.5
-    },
-    {
-      "sym": "EICHERMOT",
-      "chg": 1.47,
-      "rsi": 68.5
+      "chg": 1.07,
+      "rsi": 73.4
     },
     {
       "sym": "HINDUNILVR",
-      "chg": -0.54,
-      "rsi": 68.1
+      "chg": -0.61,
+      "rsi": 67.8
     },
     {
       "sym": "CIPLA",
-      "chg": 0.6,
-      "rsi": 68.0
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "chg": -0.14,
-      "rsi": 66.6
+      "chg": 0.34,
+      "rsi": 67.3
     },
     {
       "sym": "HCLTECH",
-      "chg": -1.0,
-      "rsi": 62.7
+      "chg": -3.0,
+      "rsi": 65.1
+    },
+    {
+      "sym": "EICHERMOT",
+      "chg": 0.28,
+      "rsi": 65.0
+    },
+    {
+      "sym": "TCS",
+      "chg": -0.85,
+      "rsi": 63.3
     }
   ],
   "scanned": 49,
