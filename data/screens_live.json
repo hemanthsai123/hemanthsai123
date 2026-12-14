@@ -1,50 +1,59 @@
 {
   "highs": [
     {
-      "sym": "ETERNAL",
-      "price": 406.65,
-      "chg": 1.07
-    }
-  ],
-  "volume": [
-    {
-      "sym": "ADANIPORTS",
-      "x": 2.7,
-      "chg": -1.37
-    }
-  ],
-  "momentum": [
-    {
-      "sym": "ETERNAL",
-      "chg": 1.07,
-      "rsi": 73.4
+      "sym": "AXISBANK",
+      "price": 1467.5,
+      "chg": 3.05
     },
     {
-      "sym": "HINDUNILVR",
-      "chg": -0.61,
-      "rsi": 67.8
-    },
-    {
-      "sym": "CIPLA",
-      "chg": 0.34,
-      "rsi": 67.3
-    },
-    {
-      "sym": "HCLTECH",
-      "chg": -3.0,
-      "rsi": 65.1
+      "sym": "APOLLOHOSP",
+      "price": 9360.0,
+      "chg": 0.92
     },
     {
       "sym": "EICHERMOT",
-      "chg": 0.28,
-      "rsi": 65.0
+      "price": 8301.0,
+      "chg": 0.59
     },
     {
-      "sym": "TCS",
-      "chg": -0.85,
-      "rsi": 63.3
+      "sym": "ETERNAL",
+      "price": 408.0,
+      "chg": 0.33
+    }
+  ],
+  "volume": [],
+  "momentum": [
+    {
+      "sym": "DIVISLAB",
+      "chg": -0.09,
+      "rsi": 74.7
+    },
+    {
+      "sym": "ETERNAL",
+      "chg": 0.33,
+      "rsi": 73.9
+    },
+    {
+      "sym": "CIPLA",
+      "chg": 0.27,
+      "rsi": 68.1
+    },
+    {
+      "sym": "AXISBANK",
+      "chg": 3.05,
+      "rsi": 67.0
+    },
+    {
+      "sym": "EICHERMOT",
+      "chg": 0.59,
+      "rsi": 66.5
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "chg": 0.92,
+      "rsi": 65.4
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-12"
+  "asof": "2026-12-14"
 }
