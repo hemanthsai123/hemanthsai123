@@ -1,59 +1,69 @@
 {
   "highs": [
     {
-      "sym": "AXISBANK",
-      "price": 1467.5,
-      "chg": 3.05
+      "sym": "EICHERMOT",
+      "price": 8511.0,
+      "chg": 2.2
+    },
+    {
+      "sym": "TECHM",
+      "price": 965.0,
+      "chg": 1.69
+    },
+    {
+      "sym": "SUNPHARMA",
+      "price": 2023.0,
+      "chg": 1.61
     },
     {
       "sym": "APOLLOHOSP",
-      "price": 9360.0,
-      "chg": 0.92
-    },
-    {
-      "sym": "EICHERMOT",
-      "price": 8301.0,
-      "chg": 0.59
+      "price": 9557.5,
+      "chg": 1.24
     },
     {
       "sym": "ETERNAL",
-      "price": 408.0,
-      "chg": 0.33
+      "price": 409.6,
+      "chg": 1.06
+    },
+    {
+      "sym": "AXISBANK",
+      "price": 1466.8,
+      "chg": 0.27
     }
   ],
   "volume": [],
   "momentum": [
     {
-      "sym": "DIVISLAB",
-      "chg": -0.09,
-      "rsi": 74.7
-    },
-    {
       "sym": "ETERNAL",
-      "chg": 0.33,
-      "rsi": 73.9
+      "chg": 1.06,
+      "rsi": 72.9
     },
     {
       "sym": "CIPLA",
-      "chg": 0.27,
-      "rsi": 68.1
-    },
-    {
-      "sym": "AXISBANK",
-      "chg": 3.05,
-      "rsi": 67.0
+      "chg": 0.94,
+      "rsi": 72.9
     },
     {
       "sym": "EICHERMOT",
-      "chg": 0.59,
-      "rsi": 66.5
+      "chg": 2.2,
+      "rsi": 72.4
     },
     {
       "sym": "APOLLOHOSP",
-      "chg": 0.92,
-      "rsi": 65.4
+      "chg": 1.24,
+      "rsi": 70.5
+    },
+    {
+      "sym": "SUNPHARMA",
+      "chg": 1.61,
+      "rsi": 68.9
+    },
+    {
+      "sym": "HDFCBANK",
+      "chg": 0.47,
+      "rsi": 68.0
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
 }
