@@ -1,75 +1,69 @@
 {
   "highs": [
     {
-      "sym": "DIVISLAB",
-      "price": 12895.0,
-      "chg": 1.37
+      "sym": "ETERNAL",
+      "price": 412.3,
+      "chg": 0.91
     },
     {
       "sym": "APOLLOHOSP",
-      "price": 9440.0,
-      "chg": 0.85
-    },
-    {
-      "sym": "EICHERMOT",
-      "price": 8328.0,
-      "chg": 0.33
-    },
-    {
-      "sym": "ICICIBANK",
-      "price": 1678.4,
-      "chg": 0.26
-    },
-    {
-      "sym": "AXISBANK",
-      "price": 1462.9,
-      "chg": -0.31
-    }
-  ],
-  "volume": [
-    {
-      "sym": "HEROMOTOCO",
-      "x": 2.8,
-      "chg": -4.45
-    },
-    {
-      "sym": "SUNPHARMA",
-      "x": 2.6,
-      "chg": 3.32
-    }
-  ],
-  "momentum": [
-    {
-      "sym": "ETERNAL",
-      "chg": -0.66,
-      "rsi": 71.3
+      "price": 9632.5,
+      "chg": 0.58
     },
     {
       "sym": "CIPLA",
-      "chg": 0.84,
-      "rsi": 70.4
+      "price": 1531.6,
+      "chg": 0.56
     },
     {
-      "sym": "APOLLOHOSP",
-      "chg": 0.85,
-      "rsi": 67.6
+      "sym": "SUNPHARMA",
+      "price": 2049.6,
+      "chg": 0.34
     },
     {
       "sym": "EICHERMOT",
-      "chg": 0.33,
-      "rsi": 67.3
+      "price": 8470.0,
+      "chg": 0.12
     },
     {
-      "sym": "HDFCBANK",
-      "chg": 0.85,
-      "rsi": 66.9
+      "sym": "DIVISLAB",
+      "price": 12921.0,
+      "chg": 0.01
+    }
+  ],
+  "volume": [],
+  "momentum": [
+    {
+      "sym": "CIPLA",
+      "chg": 0.56,
+      "rsi": 74.3
     },
     {
-      "sym": "AXISBANK",
-      "chg": -0.31,
-      "rsi": 65.8
+      "sym": "ETERNAL",
+      "chg": 0.91,
+      "rsi": 73.9
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "chg": 0.58,
+      "rsi": 72.2
+    },
+    {
+      "sym": "EICHERMOT",
+      "chg": 0.12,
+      "rsi": 71.4
+    },
+    {
+      "sym": "SUNPHARMA",
+      "chg": 0.34,
+      "rsi": 71.2
+    },
+    {
+      "sym": "LT",
+      "chg": 1.97,
+      "rsi": 70.5
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-15"
+  "asof": "2026-12-16"
 }
