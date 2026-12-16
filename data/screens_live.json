@@ -1,67 +1,68 @@
 {
   "highs": [
     {
-      "sym": "ETERNAL",
-      "price": 412.3,
-      "chg": 0.91
+      "sym": "SUNPHARMA",
+      "price": 2084.3,
+      "chg": 2.04
     },
     {
       "sym": "APOLLOHOSP",
-      "price": 9632.5,
-      "chg": 0.58
-    },
-    {
-      "sym": "CIPLA",
-      "price": 1531.6,
-      "chg": 0.56
-    },
-    {
-      "sym": "SUNPHARMA",
-      "price": 2049.6,
-      "chg": 0.34
+      "price": 9566.0,
+      "chg": -0.11
     },
     {
       "sym": "EICHERMOT",
-      "price": 8470.0,
-      "chg": 0.12
+      "price": 8430.0,
+      "chg": -0.35
     },
     {
-      "sym": "DIVISLAB",
-      "price": 12921.0,
-      "chg": 0.01
+      "sym": "ETERNAL",
+      "price": 406.95,
+      "chg": -0.4
     }
   ],
-  "volume": [],
-  "momentum": [
+  "volume": [
     {
-      "sym": "CIPLA",
-      "chg": 0.56,
-      "rsi": 74.3
-    },
-    {
-      "sym": "ETERNAL",
-      "chg": 0.91,
-      "rsi": 73.9
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "chg": 0.58,
-      "rsi": 72.2
-    },
-    {
-      "sym": "EICHERMOT",
-      "chg": 0.12,
-      "rsi": 71.4
+      "sym": "LT",
+      "x": 2.3,
+      "chg": 0.68
     },
     {
       "sym": "SUNPHARMA",
-      "chg": 0.34,
-      "rsi": 71.2
+      "x": 2.1,
+      "chg": 2.04
+    }
+  ],
+  "momentum": [
+    {
+      "sym": "SUNPHARMA",
+      "chg": 2.04,
+      "rsi": 73.8
+    },
+    {
+      "sym": "ETERNAL",
+      "chg": -0.4,
+      "rsi": 70.9
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "chg": -0.11,
+      "rsi": 70.3
+    },
+    {
+      "sym": "EICHERMOT",
+      "chg": -0.35,
+      "rsi": 69.2
+    },
+    {
+      "sym": "HDFCBANK",
+      "chg": 0.55,
+      "rsi": 67.8
     },
     {
       "sym": "LT",
-      "chg": 1.97,
-      "rsi": 70.5
+      "chg": 0.68,
+      "rsi": 67.4
     }
   ],
   "scanned": 49,
