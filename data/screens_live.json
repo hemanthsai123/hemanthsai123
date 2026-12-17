@@ -1,75 +1,59 @@
 {
   "highs": [
     {
-      "sym": "SUNPHARMA",
-      "price": 2042.6,
-      "chg": 2.59
-    },
-    {
-      "sym": "EICHERMOT",
-      "price": 8460.0,
-      "chg": 1.59
+      "sym": "CIPLA",
+      "price": 1525.9,
+      "chg": 1.16
     },
     {
       "sym": "APOLLOHOSP",
-      "price": 9576.5,
-      "chg": 1.45
-    },
-    {
-      "sym": "TECHM",
-      "price": 958.35,
-      "chg": 0.99
+      "price": 9637.0,
+      "chg": 0.74
     },
     {
       "sym": "ETERNAL",
-      "price": 408.6,
-      "chg": 0.81
+      "price": 409.6,
+      "chg": 0.65
+    },
+    {
+      "sym": "SUNPHARMA",
+      "price": 2086.7,
+      "chg": 0.12
+    }
+  ],
+  "volume": [],
+  "momentum": [
+    {
+      "sym": "SUNPHARMA",
+      "chg": 0.12,
+      "rsi": 74.0
+    },
+    {
+      "sym": "ETERNAL",
+      "chg": 0.65,
+      "rsi": 72.0
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "chg": 0.74,
+      "rsi": 72.0
+    },
+    {
+      "sym": "CIPLA",
+      "chg": 1.16,
+      "rsi": 70.1
     },
     {
       "sym": "DIVISLAB",
-      "price": 12920.0,
-      "chg": 0.19
-    }
-  ],
-  "volume": [
+      "chg": 1.34,
+      "rsi": 68.7
+    },
     {
       "sym": "LT",
-      "x": 2.1,
-      "chg": 2.05
-    }
-  ],
-  "momentum": [
-    {
-      "sym": "CIPLA",
-      "chg": 0.96,
-      "rsi": 72.9
-    },
-    {
-      "sym": "ETERNAL",
-      "chg": 0.81,
-      "rsi": 72.6
-    },
-    {
-      "sym": "EICHERMOT",
-      "chg": 1.59,
-      "rsi": 71.1
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "chg": 1.45,
-      "rsi": 70.9
-    },
-    {
-      "sym": "SUNPHARMA",
-      "chg": 2.59,
-      "rsi": 70.6
-    },
-    {
-      "sym": "HDFCBANK",
-      "chg": -0.09,
-      "rsi": 66.5
+      "chg": 0.0,
+      "rsi": 67.4
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
 }
