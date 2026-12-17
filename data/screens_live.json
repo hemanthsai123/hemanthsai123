@@ -1,52 +1,47 @@
 {
   "highs": [
     {
-      "sym": "CIPLA",
-      "price": 1525.9,
-      "chg": 1.16
+      "sym": "ETERNAL",
+      "price": 412.35,
+      "chg": 1.33
     },
     {
       "sym": "APOLLOHOSP",
-      "price": 9637.0,
-      "chg": 0.74
-    },
-    {
-      "sym": "ETERNAL",
-      "price": 409.6,
-      "chg": 0.65
+      "price": 9575.5,
+      "chg": 0.1
     },
     {
       "sym": "SUNPHARMA",
-      "price": 2086.7,
-      "chg": 0.12
+      "price": 2075.0,
+      "chg": -0.45
     }
   ],
   "volume": [],
   "momentum": [
     {
-      "sym": "SUNPHARMA",
-      "chg": 0.12,
-      "rsi": 74.0
+      "sym": "ETERNAL",
+      "chg": 1.33,
+      "rsi": 73.1
     },
     {
-      "sym": "ETERNAL",
-      "chg": 0.65,
-      "rsi": 72.0
+      "sym": "SUNPHARMA",
+      "chg": -0.45,
+      "rsi": 71.9
     },
     {
       "sym": "APOLLOHOSP",
-      "chg": 0.74,
-      "rsi": 72.0
+      "chg": 0.1,
+      "rsi": 70.5
     },
     {
       "sym": "CIPLA",
-      "chg": 1.16,
-      "rsi": 70.1
+      "chg": 0.8,
+      "rsi": 69.1
     },
     {
       "sym": "DIVISLAB",
-      "chg": 1.34,
-      "rsi": 68.7
+      "chg": 1.05,
+      "rsi": 68.2
     },
     {
       "sym": "LT",
