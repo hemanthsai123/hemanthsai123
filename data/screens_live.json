@@ -2,67 +2,87 @@
   "highs": [
     {
       "sym": "SUNPHARMA",
-      "price": 2162.5,
-      "chg": 4.22
+      "price": 2170.8,
+      "chg": 4.62
     },
     {
       "sym": "CIPLA",
-      "price": 1578.2,
-      "chg": 3.79
+      "price": 1589.5,
+      "chg": 4.54
+    },
+    {
+      "sym": "TECHM",
+      "price": 960.8,
+      "chg": 3.15
     },
     {
       "sym": "APOLLOHOSP",
-      "price": 9678.0,
-      "chg": 1.07
-    },
-    {
-      "sym": "EICHERMOT",
-      "price": 8439.0,
-      "chg": 0.99
-    },
-    {
-      "sym": "ETERNAL",
-      "price": 413.3,
-      "chg": 0.23
+      "price": 9628.0,
+      "chg": 0.55
     }
   ],
   "volume": [
     {
+      "sym": "TRENT",
+      "x": 22.0,
+      "chg": -0.78
+    },
+    {
+      "sym": "SHRIRAMFIN",
+      "x": 8.5,
+      "chg": 2.0
+    },
+    {
+      "sym": "CIPLA",
+      "x": 4.7,
+      "chg": 4.54
+    },
+    {
       "sym": "SUNPHARMA",
+      "x": 3.8,
+      "chg": 4.62
+    },
+    {
+      "sym": "BHARTIARTL",
+      "x": 3.0,
+      "chg": -1.75
+    },
+    {
+      "sym": "INDUSINDBK",
       "x": 2.5,
-      "chg": 4.22
+      "chg": 3.02
     }
   ],
   "momentum": [
     {
-      "sym": "ETERNAL",
-      "chg": 0.23,
-      "rsi": 73.5
+      "sym": "APOLLOHOSP",
+      "chg": 0.55,
+      "rsi": 71.9
     },
     {
-      "sym": "APOLLOHOSP",
-      "chg": 1.07,
-      "rsi": 73.1
+      "sym": "ETERNAL",
+      "chg": -0.51,
+      "rsi": 70.9
     },
     {
       "sym": "LT",
-      "chg": 1.16,
-      "rsi": 70.6
-    },
-    {
-      "sym": "DIVISLAB",
-      "chg": 0.16,
-      "rsi": 68.5
+      "chg": 0.81,
+      "rsi": 69.7
     },
     {
       "sym": "HDFCBANK",
-      "chg": 0.52,
-      "rsi": 68.3
+      "chg": -0.12,
+      "rsi": 66.3
     },
     {
       "sym": "EICHERMOT",
-      "chg": 0.99,
-      "rsi": 67.1
+      "chg": 0.66,
+      "rsi": 66.3
+    },
+    {
+      "sym": "DIVISLAB",
+      "chg": -0.62,
+      "rsi": 65.7
     }
   ],
   "scanned": 49,
