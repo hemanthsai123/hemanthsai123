@@ -2,41 +2,46 @@
   "highs": [
     {
       "sym": "ETERNAL",
-      "price": 410.3,
-      "chg": 3.1
+      "price": 410.5,
+      "chg": 3.15
+    },
+    {
+      "sym": "DIVISLAB",
+      "price": 12887.0,
+      "chg": -0.29
     }
   ],
   "volume": [],
   "momentum": [
     {
       "sym": "SUNPHARMA",
-      "chg": 0.14,
-      "rsi": 74.4
+      "chg": 0.19,
+      "rsi": 74.5
     },
     {
       "sym": "DIVISLAB",
-      "chg": -0.8,
-      "rsi": 65.9
+      "chg": -0.29,
+      "rsi": 68.0
     },
     {
       "sym": "ETERNAL",
-      "chg": 3.1,
-      "rsi": 65.7
+      "chg": 3.15,
+      "rsi": 65.8
+    },
+    {
+      "sym": "EICHERMOT",
+      "chg": 0.5,
+      "rsi": 64.8
     },
     {
       "sym": "CIPLA",
-      "chg": 2.62,
-      "rsi": 63.4
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "chg": -1.19,
-      "rsi": 62.7
+      "chg": 3.38,
+      "rsi": 64.8
     },
     {
       "sym": "LT",
-      "chg": 0.24,
-      "rsi": 61.5
+      "chg": 0.62,
+      "rsi": 62.8
     }
   ],
   "scanned": 49,
