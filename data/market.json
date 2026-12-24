@@ -5,9 +5,9 @@
   "source": "Yahoo Finance via yfinance (delayed); sectors and breadth from NSE end-of-day files",
   "hero": {
     "name": "Nifty 50",
-    "close": 25269.8,
-    "points": -256.2,
-    "pct": -1.0,
+    "close": 25280.4,
+    "points": -245.6,
+    "pct": -0.96,
     "month_pct": 1.4
   },
   "series": [
@@ -37,15 +37,15 @@
     },
     {
       "d": "24 Dec",
-      "c": 25269.8
+      "c": 25280.4
     }
   ],
   "indices": [
     {
       "key": "bank",
       "name": "Nifty Bank",
-      "close": 62954.35,
-      "pct": -0.06,
+      "close": 62977.1,
+      "pct": -0.02,
       "month_pct": 0.51
     },
     {
@@ -72,8 +72,8 @@
     {
       "key": "vix",
       "name": "India VIX",
-      "close": 12.77,
-      "pct": -2.28,
+      "close": 12.65,
+      "pct": -3.18,
       "month_pct": 12.08
     }
   ],
