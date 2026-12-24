@@ -1,49 +1,44 @@
 {
   "highs": [
     {
-      "sym": "ETERNAL",
-      "price": 410.5,
-      "chg": 3.15
-    },
-    {
       "sym": "DIVISLAB",
-      "price": 12887.0,
-      "chg": -0.29
+      "price": 12948.0,
+      "chg": 0.47
     }
   ],
   "volume": [],
   "momentum": [
     {
       "sym": "SUNPHARMA",
-      "chg": 0.19,
-      "rsi": 74.5
+      "chg": -0.88,
+      "rsi": 70.5
     },
     {
       "sym": "DIVISLAB",
-      "chg": -0.29,
-      "rsi": 68.0
+      "chg": 0.47,
+      "rsi": 68.9
     },
     {
       "sym": "ETERNAL",
-      "chg": 3.15,
-      "rsi": 65.8
+      "chg": -0.79,
+      "rsi": 63.0
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "chg": 0.13,
+      "rsi": 62.4
+    },
+    {
+      "sym": "INDUSINDBK",
+      "chg": 1.81,
+      "rsi": 62.2
     },
     {
       "sym": "EICHERMOT",
-      "chg": 0.5,
-      "rsi": 64.8
-    },
-    {
-      "sym": "CIPLA",
-      "chg": 3.38,
-      "rsi": 64.8
-    },
-    {
-      "sym": "LT",
-      "chg": 0.62,
-      "rsi": 62.8
+      "chg": -0.61,
+      "rsi": 61.1
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-23"
+  "asof": "2026-12-24"
 }
