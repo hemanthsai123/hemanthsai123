@@ -1,44 +1,65 @@
 {
   "highs": [
     {
-      "sym": "DIVISLAB",
-      "price": 12929.0,
-      "chg": 0.33
-    }
-  ],
-  "volume": [],
-  "momentum": [
-    {
-      "sym": "SUNPHARMA",
-      "chg": -1.09,
-      "rsi": 69.7
-    },
-    {
-      "sym": "DIVISLAB",
-      "chg": 0.33,
-      "rsi": 68.6
+      "sym": "EICHERMOT",
+      "price": 8439.5,
+      "chg": 1.25
     },
     {
       "sym": "ETERNAL",
-      "chg": -0.82,
-      "rsi": 63.0
+      "price": 412.15,
+      "chg": 1.23
     },
     {
-      "sym": "INDUSINDBK",
-      "chg": 2.2,
-      "rsi": 62.9
+      "sym": "DIVISLAB",
+      "price": 12954.0,
+      "chg": 0.19
+    }
+  ],
+  "volume": [
+    {
+      "sym": "DRREDDY",
+      "x": 2.4,
+      "chg": 2.18
     },
     {
-      "sym": "APOLLOHOSP",
-      "chg": -0.28,
-      "rsi": 60.3
+      "sym": "ITC",
+      "x": 2.3,
+      "chg": 0.24
+    }
+  ],
+  "momentum": [
+    {
+      "sym": "SUNPHARMA",
+      "chg": 0.87,
+      "rsi": 71.2
+    },
+    {
+      "sym": "DIVISLAB",
+      "chg": 0.19,
+      "rsi": 69.0
+    },
+    {
+      "sym": "ETERNAL",
+      "chg": 1.23,
+      "rsi": 65.4
     },
     {
       "sym": "EICHERMOT",
-      "chg": -0.82,
-      "rsi": 60.0
+      "chg": 1.25,
+      "rsi": 64.3
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "chg": 0.27,
+      "rsi": 61.4
+    },
+    {
+      "sym": "INDUSINDBK",
+      "chg": -0.51,
+      "rsi": 61.3
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-25"
+  "asof": "2026-12-28"
 }
