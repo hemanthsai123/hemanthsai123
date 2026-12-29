@@ -2,43 +2,53 @@
   "highs": [
     {
       "sym": "DIVISLAB",
-      "price": 12929.0,
-      "chg": 0.33
+      "price": 13253.0,
+      "chg": 2.31
+    },
+    {
+      "sym": "SUNPHARMA",
+      "price": 2167.5,
+      "chg": 0.86
+    },
+    {
+      "sym": "ETERNAL",
+      "price": 412.35,
+      "chg": 0.05
     }
   ],
   "volume": [],
   "momentum": [
     {
-      "sym": "SUNPHARMA",
-      "chg": -1.09,
-      "rsi": 69.7
+      "sym": "DIVISLAB",
+      "chg": 2.31,
+      "rsi": 73.6
     },
     {
-      "sym": "DIVISLAB",
-      "chg": 0.33,
-      "rsi": 68.6
+      "sym": "SUNPHARMA",
+      "chg": 0.86,
+      "rsi": 72.8
     },
     {
       "sym": "ETERNAL",
-      "chg": -0.82,
-      "rsi": 63.0
-    },
-    {
-      "sym": "INDUSINDBK",
-      "chg": 2.2,
-      "rsi": 62.9
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "chg": -0.28,
-      "rsi": 60.3
+      "chg": 0.05,
+      "rsi": 65.5
     },
     {
       "sym": "EICHERMOT",
-      "chg": -0.82,
-      "rsi": 60.0
+      "chg": -0.47,
+      "rsi": 61.6
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "chg": -0.25,
+      "rsi": 59.8
+    },
+    {
+      "sym": "KOTAKBANK",
+      "chg": -0.15,
+      "rsi": 55.9
     }
   ],
   "scanned": 49,
-  "asof": "2026-12-28"
+  "asof": "2026-12-29"
 }
