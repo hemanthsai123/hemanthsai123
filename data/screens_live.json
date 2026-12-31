@@ -1,52 +1,78 @@
 {
   "highs": [
     {
-      "sym": "APOLLOHOSP",
-      "price": 9618.0,
-      "chg": 2.61
-    },
-    {
-      "sym": "EICHERMOT",
-      "price": 8485.5,
-      "chg": 1.47
-    },
-    {
-      "sym": "ETERNAL",
-      "price": 417.0,
-      "chg": 0.85
-    }
-  ],
-  "volume": [],
-  "momentum": [
-    {
-      "sym": "ETERNAL",
-      "chg": 0.85,
-      "rsi": 67.9
+      "sym": "SUNPHARMA",
+      "price": 2206.2,
+      "chg": 1.79
     },
     {
       "sym": "DIVISLAB",
-      "chg": -1.58,
-      "rsi": 66.3
+      "price": 13290.0,
+      "chg": 0.28
+    },
+    {
+      "sym": "ETERNAL",
+      "price": 413.5,
+      "chg": 0.28
+    }
+  ],
+  "volume": [
+    {
+      "sym": "DIVISLAB",
+      "x": 4.3,
+      "chg": 0.28
+    },
+    {
+      "sym": "GRASIM",
+      "x": 2.6,
+      "chg": 2.14
+    },
+    {
+      "sym": "BAJFINANCE",
+      "x": 2.3,
+      "chg": 2.3
+    },
+    {
+      "sym": "ASIANPAINT",
+      "x": 2.1,
+      "chg": -1.23
+    },
+    {
+      "sym": "HINDALCO",
+      "x": 2.0,
+      "chg": -2.96
+    }
+  ],
+  "momentum": [
+    {
+      "sym": "DIVISLAB",
+      "chg": 0.28,
+      "rsi": 74.1
+    },
+    {
+      "sym": "ETERNAL",
+      "chg": 0.28,
+      "rsi": 66.1
+    },
+    {
+      "sym": "INDUSINDBK",
+      "chg": 3.24,
+      "rsi": 61.3
+    },
+    {
+      "sym": "POWERGRID",
+      "chg": 2.62,
+      "rsi": 59.6
     },
     {
       "sym": "TRENT",
-      "chg": 2.07,
-      "rsi": 64.5
+      "chg": 1.39,
+      "rsi": 59.4
     },
     {
       "sym": "EICHERMOT",
-      "chg": 1.47,
-      "rsi": 64.3
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "chg": 2.61,
-      "rsi": 64.3
-    },
-    {
-      "sym": "SUNPHARMA",
-      "chg": -3.18,
-      "rsi": 62.6
+      "chg": -0.45,
+      "rsi": 59.1
     }
   ],
   "scanned": 49,
