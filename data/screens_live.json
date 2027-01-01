@@ -1,58 +1,52 @@
 {
   "highs": [
     {
+      "sym": "APOLLOHOSP",
+      "price": 9618.0,
+      "chg": 2.61
+    },
+    {
       "sym": "EICHERMOT",
-      "price": 8846.0,
-      "chg": 4.25
+      "price": 8485.5,
+      "chg": 1.47
     },
     {
       "sym": "ETERNAL",
-      "price": 417.95,
-      "chg": 0.23
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "price": 9628.5,
-      "chg": 0.11
+      "price": 417.0,
+      "chg": 0.85
     }
   ],
-  "volume": [
-    {
-      "sym": "EICHERMOT",
-      "x": 3.6,
-      "chg": 4.25
-    }
-  ],
+  "volume": [],
   "momentum": [
     {
-      "sym": "EICHERMOT",
-      "chg": 4.25,
-      "rsi": 74.5
-    },
-    {
       "sym": "ETERNAL",
-      "chg": 0.23,
-      "rsi": 68.4
-    },
-    {
-      "sym": "TRENT",
-      "chg": 1.33,
-      "rsi": 67.5
+      "chg": 0.85,
+      "rsi": 67.9
     },
     {
       "sym": "DIVISLAB",
-      "chg": 0.13,
-      "rsi": 66.6
+      "chg": -1.58,
+      "rsi": 66.3
+    },
+    {
+      "sym": "TRENT",
+      "chg": 2.07,
+      "rsi": 64.5
+    },
+    {
+      "sym": "EICHERMOT",
+      "chg": 1.47,
+      "rsi": 64.3
     },
     {
       "sym": "APOLLOHOSP",
-      "chg": 0.11,
-      "rsi": 64.6
+      "chg": 2.61,
+      "rsi": 64.3
     },
     {
       "sym": "SUNPHARMA",
-      "chg": 0.14,
-      "rsi": 62.9
+      "chg": -3.18,
+      "rsi": 62.6
     }
   ],
   "scanned": 49,
